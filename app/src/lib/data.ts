@@ -13,6 +13,7 @@ export interface Place {
   bestSeason: { en: string; ru: string };
   duration: { en: string; ru: string };
   rating: number;
+  coordinates: { lat: number; lng: number };
   tags: string[];
 }
 
@@ -84,6 +85,7 @@ export const places: Place[] = [
     bestSeason: { en: "June — September", ru: "Июнь — Сентябрь" },
     duration: { en: "2-5 days", ru: "2-5 дней" },
     rating: 4.9,
+    coordinates: { lat: 42.45, lng: 77.25 },
     tags: ["lake", "beach", "swimming", "mountains"],
   },
   {
@@ -105,6 +107,7 @@ export const places: Place[] = [
     bestSeason: { en: "June — August", ru: "Июнь — Август" },
     duration: { en: "2-3 days", ru: "2-3 дня" },
     rating: 4.8,
+    coordinates: { lat: 41.78, lng: 75.15 },
     tags: ["lake", "yurt", "nomadic", "horse riding"],
   },
   {
@@ -126,6 +129,7 @@ export const places: Place[] = [
     bestSeason: { en: "May — October", ru: "Май — Октябрь" },
     duration: { en: "1-2 days", ru: "1-2 дня" },
     rating: 4.7,
+    coordinates: { lat: 42.55, lng: 74.48 },
     tags: ["hiking", "glacier", "mountains", "trekking"],
   },
   {
@@ -147,6 +151,7 @@ export const places: Place[] = [
     bestSeason: { en: "April — October", ru: "Апрель — Октябрь" },
     duration: { en: "Half day", ru: "Полдня" },
     rating: 4.6,
+    coordinates: { lat: 42.33, lng: 77.28 },
     tags: ["canyon", "photography", "geological"],
   },
   {
@@ -168,6 +173,7 @@ export const places: Place[] = [
     bestSeason: { en: "May — September", ru: "Май — Сентябрь" },
     duration: { en: "1-2 days", ru: "1-2 дня" },
     rating: 4.7,
+    coordinates: { lat: 42.33, lng: 78.23 },
     tags: ["rocks", "hot springs", "hiking", "photography"],
   },
   {
@@ -188,6 +194,7 @@ export const places: Place[] = [
     bestSeason: { en: "Year-round", ru: "Круглый год" },
     duration: { en: "Half day", ru: "Полдня" },
     rating: 4.3,
+    coordinates: { lat: 42.75, lng: 75.05 },
     tags: ["history", "silk road", "architecture", "museum"],
   },
   {
@@ -209,6 +216,7 @@ export const places: Place[] = [
     bestSeason: { en: "May — October", ru: "Май — Октябрь" },
     duration: { en: "2-3 days", ru: "2-3 дня" },
     rating: 4.6,
+    coordinates: { lat: 41.33, lng: 72.94 },
     tags: ["forest", "waterfall", "community", "trekking"],
   },
   {
@@ -230,6 +238,7 @@ export const places: Place[] = [
     bestSeason: { en: "July — September", ru: "Июль — Сентябрь" },
     duration: { en: "2-3 days", ru: "2-3 дня" },
     rating: 4.9,
+    coordinates: { lat: 42.38, lng: 78.56 },
     tags: ["trekking", "glacier", "lake", "alpine"],
   },
   {
@@ -250,6 +259,7 @@ export const places: Place[] = [
     bestSeason: { en: "Year-round", ru: "Круглый год" },
     duration: { en: "Half day", ru: "Полдня" },
     rating: 4.4,
+    coordinates: { lat: 40.53, lng: 72.8 },
     tags: ["unesco", "sacred", "history", "pilgrimage"],
   },
   {
@@ -270,6 +280,7 @@ export const places: Place[] = [
     bestSeason: { en: "June — September", ru: "Июнь — Сентябрь" },
     duration: { en: "1-2 days", ru: "1-2 дня" },
     rating: 4.5,
+    coordinates: { lat: 40.83, lng: 75.55 },
     tags: ["silk road", "history", "caravanserai", "remote"],
   },
   {
@@ -291,6 +302,7 @@ export const places: Place[] = [
     bestSeason: { en: "December — March", ru: "Декабрь — Март" },
     duration: { en: "2-5 days", ru: "2-5 дней" },
     rating: 4.5,
+    coordinates: { lat: 42.45, lng: 78.39 },
     tags: ["skiing", "snowboard", "winter", "mountains"],
   },
   {
@@ -311,6 +323,7 @@ export const places: Place[] = [
     bestSeason: { en: "May — October", ru: "Май — Октябрь" },
     duration: { en: "2-4 days", ru: "2-4 дня" },
     rating: 4.6,
+    coordinates: { lat: 42.78, lng: 75.65 },
     tags: ["horse riding", "valley", "village", "trekking"],
   },
 ];

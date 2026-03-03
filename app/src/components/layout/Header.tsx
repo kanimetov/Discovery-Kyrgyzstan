@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Globe, User } from "lucide-react";
+import { Globe, User, Map } from "lucide-react";
 import { useLocale } from "@/lib/locale";
 
 export default function Header() {
@@ -15,6 +15,13 @@ export default function Header() {
         </Link>
 
         <div className="flex items-center gap-4">
+          <Link
+            href="/map"
+            className="flex items-center gap-1.5 text-sm text-white/80 transition hover:text-white"
+          >
+            <Map className="h-4 w-4" />
+            {lang === "en" ? "Map" : "Карта"}
+          </Link>
           <button
             onClick={toggle}
             className="flex items-center gap-1.5 rounded-full border border-white/20 px-3 py-1.5 text-sm text-white/80 transition hover:border-white/40 hover:text-white"
